@@ -1,8 +1,7 @@
 {
- "base": "https://feat-chambers-dominant-livestock.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://feat-chambers-dominant-livestock.trycloudflare.com",
-  "https://love-refined-triangle-alignment.trycloudflare.com"
+  "https://api.trycloudflare.com"
  ],
- "updated": "2026-11-27T06:12:21-0800"
+ "updated": "2026-11-28T19:55:19-0800"
 }
