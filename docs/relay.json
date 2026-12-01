@@ -1,8 +1,7 @@
 {
  "base": "https://tenant-works-minority-antenna.trycloudflare.com",
  "bases": [
-  "https://tenant-works-minority-antenna.trycloudflare.com",
-  "https://cycles-colorado-enclosure-existed.trycloudflare.com"
+  "https://tenant-works-minority-antenna.trycloudflare.com"
  ],
- "updated": "2026-11-30T23:51:17-0800"
+ "updated": "2026-11-30T23:53:33-0800"
 }
