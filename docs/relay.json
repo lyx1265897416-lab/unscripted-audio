@@ -1,7 +1,8 @@
 {
  "base": "https://supply-garden-xbox-tba.trycloudflare.com",
  "bases": [
-  "https://supply-garden-xbox-tba.trycloudflare.com"
+  "https://supply-garden-xbox-tba.trycloudflare.com",
+  "https://suitable-noted-ticket-heights.trycloudflare.com"
  ],
- "updated": "2026-12-01T03:31:05-0800"
+ "updated": "2026-12-01T03:32:09-0800"
 }
