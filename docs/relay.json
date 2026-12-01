@@ -1,7 +1,8 @@
 {
- "base": "https://cycles-colorado-enclosure-existed.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
+  "https://api.trycloudflare.com",
   "https://cycles-colorado-enclosure-existed.trycloudflare.com"
  ],
- "updated": "2026-11-30T23:59:30-0800"
+ "updated": "2026-12-01T00:03:07-0800"
 }
