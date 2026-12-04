@@ -1,8 +1,7 @@
 {
  "base": "https://clips-attended-minutes-loads.trycloudflare.com",
  "bases": [
-  "https://clips-attended-minutes-loads.trycloudflare.com",
-  "https://reproduction-nvidia-grande-pockets.trycloudflare.com"
+  "https://clips-attended-minutes-loads.trycloudflare.com"
  ],
- "updated": "2026-12-03T19:12:32-0800"
+ "updated": "2026-12-04T02:03:49-0800"
 }
