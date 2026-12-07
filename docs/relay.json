@@ -1,8 +1,7 @@
 {
  "base": "https://writings-trip-worldcat-suite.trycloudflare.com",
  "bases": [
-  "https://writings-trip-worldcat-suite.trycloudflare.com",
-  "https://holders-equivalent-provision-successful.trycloudflare.com"
+  "https://writings-trip-worldcat-suite.trycloudflare.com"
  ],
- "updated": "2026-12-06T02:56:49-0800"
+ "updated": "2026-12-06T18:38:29-0800"
 }
