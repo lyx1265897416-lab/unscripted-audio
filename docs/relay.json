@@ -1,8 +1,8 @@
 {
- "base": "https://api.trycloudflare.com",
+ "base": "https://vhs-pickup-richard-mixing.trycloudflare.com",
  "bases": [
-  "https://api.trycloudflare.com",
+  "https://vhs-pickup-richard-mixing.trycloudflare.com",
   "https://inspection-validity-along-verified.trycloudflare.com"
  ],
- "updated": "2026-12-08T04:50:27-0800"
+ "updated": "2026-12-08T05:50:52-0800"
 }
