@@ -1,8 +1,8 @@
 {
- "base": "https://api.trycloudflare.com",
+ "base": "https://while-holdings-hydrogen-office.trycloudflare.com",
  "bases": [
-  "https://api.trycloudflare.com",
+  "https://while-holdings-hydrogen-office.trycloudflare.com",
   "https://sticks-explore-financing-souls.trycloudflare.com"
  ],
- "updated": "2026-12-07T19:52:42-0800"
+ "updated": "2026-12-07T21:54:58-0800"
 }
