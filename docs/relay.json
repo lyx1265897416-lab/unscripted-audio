@@ -1,8 +1,8 @@
 {
- "base": "https://diary-ask-mambo-latter.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://diary-ask-mambo-latter.trycloudflare.com",
-  "https://hampton-judges-calendar-senator.trycloudflare.com"
+  "https://api.trycloudflare.com",
+  "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-08T09:18:15-0800"
+ "updated": "2026-12-08T20:26:30-0800"
 }
