@@ -1,8 +1,7 @@
 {
- "base": "https://api.trycloudflare.com",
+ "base": "https://wall-facial-duke-recipe.trycloudflare.com",
  "bases": [
-  "https://api.trycloudflare.com",
-  "https://api.trycloudflare.com"
+  "https://wall-facial-duke-recipe.trycloudflare.com"
  ],
- "updated": "2026-12-08T20:26:30-0800"
+ "updated": "2026-12-08T20:32:13-0800"
 }
