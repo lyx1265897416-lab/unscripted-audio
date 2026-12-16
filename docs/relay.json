@@ -1,8 +1,7 @@
 {
- "base": "https://manufacturer-picture-merchants-tactics.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://manufacturer-picture-merchants-tactics.trycloudflare.com",
-  "https://warren-timber-reach-alike.trycloudflare.com"
+  "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-16T02:23:37-0800"
+ "updated": "2026-12-16T06:49:24-0800"
 }
