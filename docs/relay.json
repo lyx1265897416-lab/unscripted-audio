@@ -1,7 +1,8 @@
 {
- "base": "https://api.trycloudflare.com",
+ "base": "https://opposition-windsor-rentals-purple.trycloudflare.com",
  "bases": [
-  "https://api.trycloudflare.com"
+  "https://opposition-windsor-rentals-purple.trycloudflare.com",
+  "https://pod-disclaimers-ads-premium.trycloudflare.com"
  ],
- "updated": "2026-12-16T23:56:02-0800"
+ "updated": "2026-12-17T00:05:15-0800"
 }
