@@ -1,8 +1,7 @@
 {
- "base": "https://valves-teacher-without-ratio.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://valves-teacher-without-ratio.trycloudflare.com",
-  "https://housewives-camps-fares-strings.trycloudflare.com"
+  "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-16T18:54:46-0800"
+ "updated": "2026-12-16T23:56:02-0800"
 }
