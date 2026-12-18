@@ -1,7 +1,7 @@
 {
- "base": "https://examinations-cheats-labour-applicable.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://examinations-cheats-labour-applicable.trycloudflare.com"
+  "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-18T12:26:50-0800"
+ "updated": "2026-12-18T13:06:30-0800"
 }
