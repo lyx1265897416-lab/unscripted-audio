@@ -1,8 +1,7 @@
 {
- "base": "https://gba-simulation-daughters-exercise.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://gba-simulation-daughters-exercise.trycloudflare.com",
-  "https://pod-disclaimers-ads-premium.trycloudflare.com"
+  "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-18T03:36:20-0800"
+ "updated": "2026-12-18T09:39:14-0800"
 }
