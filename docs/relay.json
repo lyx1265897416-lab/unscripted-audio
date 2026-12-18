@@ -1,8 +1,7 @@
 {
- "base": "https://api.trycloudflare.com",
+ "base": "https://metal-trust-radical-patch.trycloudflare.com",
  "bases": [
-  "https://api.trycloudflare.com",
-  "https://api.trycloudflare.com"
+  "https://metal-trust-radical-patch.trycloudflare.com"
  ],
- "updated": "2026-12-18T13:42:31-0800"
+ "updated": "2026-12-18T14:26:54-0800"
 }
