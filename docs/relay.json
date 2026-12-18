@@ -1,7 +1,7 @@
 {
- "base": "https://ross-tigers-table-exist.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://ross-tigers-table-exist.trycloudflare.com"
+  "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-18T11:25:55-0800"
+ "updated": "2026-12-18T11:43:58-0800"
 }
