@@ -1,8 +1,7 @@
 {
- "base": "https://sixth-roger-vehicles-laboratory.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://sixth-roger-vehicles-laboratory.trycloudflare.com",
   "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-18T10:31:23-0800"
+ "updated": "2026-12-18T10:40:25-0800"
 }
