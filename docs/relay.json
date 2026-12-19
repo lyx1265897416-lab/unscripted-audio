@@ -1,8 +1,7 @@
 {
- "base": "https://ellis-bat-threatened-weed.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://ellis-bat-threatened-weed.trycloudflare.com",
   "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-18T22:36:44-0800"
+ "updated": "2026-12-18T22:39:34-0800"
 }
