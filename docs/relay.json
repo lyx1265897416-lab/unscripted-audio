@@ -1,7 +1,7 @@
 {
- "base": "https://api.trycloudflare.com",
+ "base": "https://announcements-pike-customers-entering.trycloudflare.com",
  "bases": [
-  "https://api.trycloudflare.com"
+  "https://announcements-pike-customers-entering.trycloudflare.com"
  ],
- "updated": "2026-12-19T02:54:11-0800"
+ "updated": "2026-12-19T03:29:03-0800"
 }
