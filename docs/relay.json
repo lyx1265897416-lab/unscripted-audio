@@ -1,8 +1,7 @@
 {
- "base": "https://metal-trust-radical-patch.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://metal-trust-radical-patch.trycloudflare.com",
-  "https://individually-very-griffin-prostate.trycloudflare.com"
+  "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-18T14:29:26-0800"
+ "updated": "2026-12-18T16:09:59-0800"
 }
