@@ -1,8 +1,7 @@
 {
- "base": "https://growing-visited-wed-processing.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://growing-visited-wed-processing.trycloudflare.com",
   "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-23T01:18:35-0800"
+ "updated": "2026-12-23T06:27:37-0800"
 }
