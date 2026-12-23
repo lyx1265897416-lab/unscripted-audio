@@ -1,7 +1,8 @@
 {
  "base": "https://remark-plot-landscapes-tap.trycloudflare.com",
  "bases": [
-  "https://remark-plot-landscapes-tap.trycloudflare.com"
+  "https://remark-plot-landscapes-tap.trycloudflare.com",
+  "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-22T23:06:14-0800"
+ "updated": "2026-12-22T23:12:29-0800"
 }
