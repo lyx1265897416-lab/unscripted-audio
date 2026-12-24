@@ -1,7 +1,8 @@
 {
- "base": "https://api.trycloudflare.com",
+ "base": "https://nathan-others-visit-belief.trycloudflare.com",
  "bases": [
+  "https://nathan-others-visit-belief.trycloudflare.com",
   "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-23T19:01:43-0800"
+ "updated": "2026-12-23T19:05:08-0800"
 }
