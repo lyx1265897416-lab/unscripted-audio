@@ -1,8 +1,7 @@
 {
- "base": "https://ruling-mobility-move-replace.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://ruling-mobility-move-replace.trycloudflare.com",
   "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-23T06:43:38-0800"
+ "updated": "2026-12-23T19:01:43-0800"
 }
