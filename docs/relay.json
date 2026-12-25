@@ -1,8 +1,7 @@
 {
- "base": "https://messaging-grew-into-shaped.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://messaging-grew-into-shaped.trycloudflare.com",
   "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-24T14:56:05-0800"
+ "updated": "2026-12-24T21:50:45-0800"
 }
