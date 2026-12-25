@@ -1,8 +1,7 @@
 {
- "base": "https://soundtrack-enhancement-paperbacks-comedy.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://soundtrack-enhancement-paperbacks-comedy.trycloudflare.com",
   "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-24T21:54:17-0800"
+ "updated": "2026-12-25T08:47:54-0800"
 }
