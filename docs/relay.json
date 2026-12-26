@@ -1,8 +1,8 @@
 {
- "base": "https://api.trycloudflare.com",
+ "base": "https://solutions-accidents-second-become.trycloudflare.com",
  "bases": [
-  "https://api.trycloudflare.com",
-  "https://api.trycloudflare.com"
+  "https://solutions-accidents-second-become.trycloudflare.com",
+  "https://stored-incidents-tropical-arnold.trycloudflare.com"
  ],
- "updated": "2026-12-26T02:53:37-0800"
+ "updated": "2026-12-26T02:54:43-0800"
 }
