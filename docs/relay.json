@@ -1,8 +1,7 @@
 {
- "base": "https://vocabulary-dictionaries-rebate-tel.trycloudflare.com",
+ "base": "https://api.trycloudflare.com",
  "bases": [
-  "https://vocabulary-dictionaries-rebate-tel.trycloudflare.com",
   "https://api.trycloudflare.com"
  ],
- "updated": "2026-12-25T16:53:33-0800"
+ "updated": "2026-12-25T21:55:54-0800"
 }
